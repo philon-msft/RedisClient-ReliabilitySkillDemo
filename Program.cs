@@ -4,6 +4,7 @@ Console.WriteLine("Enter Redis connection string:");
 var redisConnectionString = Console.ReadLine();
 
 var options = ConfigurationOptions.Parse(redisConnectionString);
+options.ConnectTimeout = 1000;
 options.SyncTimeout = 1000;
 
 
